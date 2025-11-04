@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    android:background="#F5F5F5"> <ImageView
+    android:layout_width="80dp"
+    android:layout_height="80dp"
+    android:src="@drawable/ic_app_logo"
+    android:contentDescription="App Logo"
+
+    android:layout_marginTop="32dp"
+    android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="CREATE YOUR ACCOUNT"
+        android:textSize="20sp"
+        android:textColor="#333333"
+        android:textStyle="bold"
+        android:layout_marginBottom="32dp"/>
+
+    <EditText
+        android:id="@+id/input_name"
+        android:layout_width="330dp"
+        android:layout_height="wrap_content"
+        android:hint="Name"
+        android:textColor="#333333"
+
+        android:textColorHint="#9E9E9E"
+        android:background="@drawable/rounded_edittext_bg"
+        android:padding="12dp"
+        android:inputType="textPersonName"
+        android:minHeight="48dp"
+        android:layout_marginBottom="12dp"/>
+
+    <EditText
+        android:id="@+id/input_email"
+        android:layout_width="330dp"
+        android:layout_height="wrap_content"
+        android:hint="Email"
+        android:textColor="#333333"
+        android:textColorHint="#9E9E9E"
+        android:background="@drawable/rounded_edittext_bg"
+        android:padding="12dp"
+        android:inputType="textEmailAddress"
+        android:minHeight="48dp"
+        android:layout_marginBottom="12dp"/>
+
+    <EditText
+        android:id="@+id/input_phone"
+        android:layout_width="330dp"
+        android:layout_height="wrap_content"
+        android:hint="Phone Number"
+        android:textColor="#333333"
+        android:textColorHint="#9E9E9E"
+        android:background="@drawable/rounded_edittext_bg"
+        android:padding="12dp"
+        android:inputType="phone"
+        android:minHeight="48dp"
+        android:layout_marginBottom="12dp"/>
+
+    <EditText
+        android:id="@+id/input_username"
+        android:layout_width="330dp"
+        android:layout_height="wrap_content"
+        android:hint="Username"
+        android:textColor="#333333"
+        android:textColorHint="#9E9E9E"
+        android:background="@drawable/rounded_edittext_bg"
+        android:padding="12dp"
+        android:inputType="text"
+        android:minHeight="48dp"
+        android:layout_marginBottom="12dp"/>
+
+    <EditText
+        android:id="@+id/input_password"
+        android:layout_width="330dp"
+        android:layout_height="wrap_content"
+        android:hint="Password"
+        android:textColor="#333333"
+        android:textColorHint="#9E9E9E"
+        android:background="@drawable/rounded_edittext_bg"
+        android:padding="12dp"
+        android:inputType="textPassword"
+        android:minHeight="48dp"
+        android:layout_marginBottom="32dp"/>
+
+    <Button
+        android:id="@+id/button_register"
+        android:layout_width="330dp"
+        android:layout_height="wrap_content"
+        android:text="SIGN UP"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:backgroundTint="#3F51B5"
+        android:textColor="#FFFFFF"
+        android:paddingVertical="12dp"
+        android:minHeight="56dp"/>
+    <TextView
+        android:id="@+id/text_view_login_link"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Already have an account? Login here"
+        android:textColor="#3F51B5"
+        android:textSize="14sp"
+        android:padding="8dp"
+        android:clickable="true"
+        android:focusable="true"/>
+
+</LinearLayout>

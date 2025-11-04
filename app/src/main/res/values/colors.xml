@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white_background">#F8F9FA</color> <color name="text_primary_dark">#212529</color> <color name="text_secondary_gray">#6C757D</color> <color name="text_input_dark">#343A40</color> <color name="text_hint_light">#ADB5BD</color> <color name="button_primary_blue">#007BFF</color> <color name="button_text_white">#FFFFFF</color>
+
+    <color name="link_secondary_blue">#0056B3</color> <color name="input_border_default">#CED4DA</color> <color name="input_background_white">#FFFFFF</color>
+</resources>
